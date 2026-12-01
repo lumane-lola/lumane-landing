@@ -7,8 +7,10 @@ Static marketing site for [lumane.health](https://lumane.health) — the care tr
 ```
 ├── index.html                   # Landing page
 ├── about.html                   # About / founders page
-├── privacy/index.html           # Privacy notice
-├── terms/index.html             # Terms of service
+├── privacy/index.html           # Privacy Policy
+├── terms/index.html             # Website Terms of Use
+├── platform-terms/index.html    # Platform Terms of Use (incl. Referral Recipient Terms, #recipients)
+├── privacy-policy/, tos/, …     # Redirect stubs from old legal URLs to /privacy/ or /terms/
 ├── lola/                        # Lola waitlist page (self-contained)
 ├── discharge-teams/             # "For discharge teams" Early Access page (self-contained: own styles.css + page.js)
 ├── apps-script/lola-waitlist.gs # Apps Script backing the Lola waitlist form
@@ -31,7 +33,7 @@ The site implements the **Lumane Health UI design system** (from the Claude Desi
 
 ## Pages
 
-Every page is plain static HTML — no build step, no framework. Shared header/footer markup is duplicated per page; if you change it, change it everywhere (index, about, terms, privacy). /discharge-teams/ has its own header/footer from the design-system kit; keep its nav links in sync too.
+Every page is plain static HTML — no build step, no framework. Shared header/footer markup is duplicated per page; if you change it, change it everywhere (index, about, privacy, terms, platform-terms). /discharge-teams/ has its own header/footer from the design-system kit; keep its nav links in sync too.
 
 Every "Let's talk" CTA (marked `data-talk`) opens the demo-booking modal, which POSTs to the Apps Script endpoint in `config.js` (`SIGNUP_URL`, payload `formType: 'facility-demo'`). The links keep `mailto:team@lumane.health` as the no-JS fallback.
 

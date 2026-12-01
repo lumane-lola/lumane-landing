@@ -704,8 +704,11 @@ function Footer() {
             <img src="LumaneLogo.png" alt="Lumane" className="brand-logo" style={{ height: 32 }} />
             <div style={{ fontSize: 12, color: 'var(--muted)' }}>© 2026 Lumane Health, Inc.</div>
           </div>
-          <div style={{ fontSize: 12, color: 'var(--muted)' }}>
-            Patient consent at the core &middot; HIPAA-aware
+          <div style={{ fontSize: 12, color: 'var(--muted)', display: 'flex', gap: 16, flexWrap: 'wrap', alignItems: 'center' }}>
+            <span>Patient consent at the core &middot; HIPAA-aware</span>
+            <a href="/privacy/" style={{ color: '#E2725B' }}>Privacy Policy</a>
+            <a href="/terms/" style={{ color: '#E2725B' }}>Website Terms</a>
+            <a href="/platform-terms/" style={{ color: '#E2725B' }}>Platform Terms</a>
           </div>
         </div>
       </div>
