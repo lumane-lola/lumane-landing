@@ -1,6 +1,6 @@
 # Lumane Landing
 
-Static marketing site for [lumane.health](https://lumane.health) — the care transitions platform for post-acute care.
+Static marketing site for [lumane.health](https://lumane.health) — care coordination for nursing facility discharges.
 
 ## Structure
 
@@ -11,13 +11,11 @@ Static marketing site for [lumane.health](https://lumane.health) — the care tr
 ├── terms/index.html             # Website Terms of Use
 ├── platform-terms/index.html    # Platform Terms of Use (incl. Referral Recipient Terms, #recipients)
 ├── privacy-policy/, tos/, …     # Redirect stubs from old legal URLs to /privacy/ or /terms/
-├── lola/                        # Lola waitlist page (self-contained)
 ├── discharge-teams/             # "For discharge teams" Early Access page (self-contained: own styles.css + page.js)
-├── apps-script/lola-waitlist.gs # Apps Script backing the Lola waitlist form
 ├── apps-script/discharge-early-access.gs # Apps Script: logs Early Access requests to a Sheet + emails team@lumane.health
 ├── styles/site.css              # Design tokens + all site styles
 ├── js/site.js                   # Reveal-on-scroll, nav fade, page transitions, "Let's talk" modal
-├── config.js                    # Apps Script endpoints (demo booking + Lola waitlist + discharge Early Access)
+├── config.js                    # Apps Script endpoints (demo booking + discharge Early Access)
 ├── assets/                      # Images: logos, founders, hero photo
 ├── favicon.svg
 └── CNAME                        # GitHub Pages custom domain
